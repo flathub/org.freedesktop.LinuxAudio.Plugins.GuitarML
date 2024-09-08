@@ -1,11 +1,10 @@
 {
     "id": "org.freedesktop.LinuxAudio.Plugins.GuitarML",
     "runtime": "org.freedesktop.LinuxAudio.BaseExtension",
-    "sdk": "org.freedesktop.Sdk//23.08",
+    "sdk": "org.freedesktop.Sdk//24.08",
     "runtime-version": "stable",
     "build-extension": true,
-    "appstream-compose": false,
-    "branch": "23.08",
+    "branch": "24.08",
     "build-options": {
         "prefix": "/app/extensions/Plugins/GuitarML"
     },
@@ -222,8 +221,7 @@
                 "install -d ${FLATPAK_DEST}/vst3",
                 "strip SmartAmp_artefacts/Release/VST3/*.vst3/Contents/*-linux/*.so",
                 "cp -a SmartAmp_artefacts/Release/VST3/*.vst3 ${FLATPAK_DEST}/vst3/",
-                "install -Dm644 ../org.freedesktop.LinuxAudio.Plugins.GuitarML.metainfo.xml -t ${FLATPAK_DEST}/share/metainfo",
-                "appstream-compose --basename=org.freedesktop.LinuxAudio.Plugins.GuitarML --prefix=${FLATPAK_DEST} --origin=flatpak org.freedesktop.LinuxAudio.Plugins.GuitarML"
+                "install -Dm644 ../org.freedesktop.LinuxAudio.Plugins.GuitarML.metainfo.xml -t ${FLATPAK_DEST}/share/metainfo"
             ],
             "sources": [
                 {

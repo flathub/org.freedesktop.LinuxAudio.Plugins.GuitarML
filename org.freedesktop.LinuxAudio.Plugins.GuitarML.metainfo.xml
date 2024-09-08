@@ -3,7 +3,7 @@
     <id>org.freedesktop.LinuxAudio.Plugins.GuitarML</id>
     <extends>org.freedesktop.LinuxAudio.BaseExtension</extends>
     <name>GuitarML</name>
-    <summary>GuitarML Amplifier and Pedals VST3 plugins.</summary>
+    <summary>GuitarML Amplifier and Pedals VST3 plugins</summary>
     <description>
       <p>Include the following GuitarML VST3 plugins</p>
       <ul>
